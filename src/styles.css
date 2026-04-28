@@ -22,12 +22,12 @@
 
 
 /* ============================================================
-   DESIGN TOKENS — DARK (default)
+   TOKENS — DARK
    ============================================================ */
 
 :root {
     --bg-gradient:
-        radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.05) 1px, transparent 0)
+        radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.08) 1px, transparent 0)
         0 0 / 22px 22px,
         #1f1f1f;
 
@@ -45,22 +45,22 @@
 
 
 /* ============================================================
-   DESIGN TOKENS — LIGHT
+   TOKENS — LIGHT
    ============================================================ */
 
 body.light {
     --bg-gradient:
-        radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.14) 1px, transparent 0)
+        radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.16) 1px, transparent 0)
         0 0 / 20px 20px,
-        #f6f4ef;
+        #ece9e2;
 
-    --surface:         rgba(0, 0, 0, 0.04);
-    --surface-2:       rgba(0, 0, 0, 0.10);
-    --surface-border:  rgba(0, 0, 0, 0.12);
+    --surface:         rgba(0, 0, 0, 0.08);
+    --surface-2:       rgba(0, 0, 0, 0.14);
+    --surface-border:  rgba(0, 0, 0, 0.18);
     --text-color:      #1f1f1f;
     --muted-text:      rgba(31, 31, 31, 0.72);
-    --accent-color:    #d39d2d;
-    --shadow-soft:     0 14px 34px rgba(0, 0, 0, 0.08);
+    --accent-color:    #e6b84f;
+    --shadow-soft:     0 14px 34px rgba(0, 0, 0, 0.12);
 }
 
 
@@ -101,7 +101,7 @@ button:hover {
 
 
 /* ============================================================
-   LAYOUT — SECTIONS
+   SECTIONS
    ============================================================ */
 
 section {
@@ -113,17 +113,12 @@ section {
 }
 
 #projects   { scroll-margin-top: -45px; }
-#about      { scroll-margin-top: 20px; }
+#about      { scroll-margin-top: 5px; }
 #experience { scroll-margin-top: 20px; }
 #contact    { scroll-margin-top: 80px; }
 
-section + section {
-    margin-top: 0;
-}
-
-section:last-of-type {
-    margin-bottom: 0;
-}
+section + section  { margin-top: 0; }
+section:last-of-type { margin-bottom: 0; }
 
 .section-intro {
     max-width: 760px;
@@ -136,7 +131,7 @@ section:last-of-type {
 
 
 /* ============================================================
-   SHARED SURFACE STYLES — THEME TOGGLE / LANG / CONTACT BTN
+   SHARED — TOGGLE / LANG / CONTACT BTN
    ============================================================ */
 
 #themeToggle,
@@ -153,9 +148,10 @@ section:last-of-type {
 body.light #themeToggle,
 body.light .lang-btn,
 body.light .contact-btn {
+    background: rgba(0, 0, 0, 0.08);
     box-shadow:
-        inset -2px -2px 2px rgba(0, 0, 0, 0.25),
-        inset  2px  2px 2px rgba(0, 0, 0, 0.08),
+        inset -2px -2px 2px rgba(0, 0, 0, 0.2),
+        inset  2px  2px 2px rgba(0, 0, 0, 0.06),
         var(--shadow-soft);
 }
 
@@ -171,7 +167,7 @@ body.light .contact-btn {
 
 
 /* ============================================================
-   THEME TOGGLE — always fixed, never moves
+   THEME TOGGLE
    ============================================================ */
 
 #themeToggle {
@@ -215,7 +211,7 @@ body.light .toggle-circle {
 
 
 /* ============================================================
-   LANGUAGE SELECTOR — always fixed, never moves
+   LANGUAGE SELECTOR
    ============================================================ */
 
 .language-selector {
@@ -281,7 +277,7 @@ body.light .toggle-circle {
 
 
 /* ============================================================
-   CONTACT ICONS — sticky after scroll, move into nav bar
+   CONTACT ICONS
    ============================================================ */
 
 .contact-icons {
@@ -365,8 +361,8 @@ body.light       .contact-btn svg { fill: #1f1f1f; }
 
 body.light .hero-title {
     text-shadow:
-        0 0  6px rgba(0, 0, 0, 0.18),
-        0 0 18px rgba(0, 0, 0, 0.08);
+        0 0  8px rgba(0, 0, 0, 0.22),
+        0 0 22px rgba(0, 0, 0, 0.12);
 }
 
 .hero-line {
@@ -384,7 +380,10 @@ body.light .hero-title {
 }
 
 body.light .highlight {
-    text-shadow: 0 0 6px rgba(230, 184, 79, 0.4);
+    text-shadow:
+        0 0  8px rgba(230, 184, 79, 0.9),
+        0 0 20px rgba(230, 184, 79, 0.6),
+        0 0 40px rgba(230, 184, 79, 0.3);
 }
 
 .cursor {
@@ -396,7 +395,7 @@ body.light .highlight {
 
 
 /* ============================================================
-   FLOATING MENU / NAV
+   NAV / FLOATING MENU
    ============================================================ */
 
 .floating-menu {
@@ -440,6 +439,25 @@ body.light .highlight {
         0 0 10px rgba(230, 184, 79, 0.12);
 }
 
+body.light .floating-menu {
+    background: rgba(0, 0, 0, 0.06);
+    backdrop-filter: blur(16px);
+    box-shadow:
+        inset -0.35px -0.35px 0 rgba(0, 0, 0, 0.15),
+        inset  0.35px  0.35px 0 rgba(255, 255, 255, 0.35),
+        0 5px 16px rgba(0, 0, 0, 0.12);
+}
+
+body.light .floating-menu.sticky {
+    background: rgba(236, 233, 226, 0.55);
+    backdrop-filter: blur(20px);
+    box-shadow:
+        inset -0.35px -0.35px 0 rgba(0, 0, 0, 0.12),
+        inset  0.35px  0.35px 0 rgba(255, 255, 255, 0.4),
+        0 8px 26px rgba(0, 0, 0, 0.14),
+        0 0 10px rgba(230, 184, 79, 0.10);
+}
+
 .floating-menu a {
     text-decoration: none;
     font-size: clamp(1rem, 1.8vw, 1.45rem);
@@ -464,7 +482,7 @@ body.light .highlight {
 
 
 /* ============================================================
-   SECTION HEADINGS (shared)
+   SECTION HEADINGS
    ============================================================ */
 
 .projects h2,
@@ -542,9 +560,7 @@ body.light .experience-column h2 {
         0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
-.project-center {
-    transform: translateY(40px);
-}
+.project-center { transform: translateY(40px); }
 
 .project-center:hover,
 .project-center.active {
@@ -692,25 +708,18 @@ body.light .experience-column h2 {
     position: relative;
     width: min(100%, 260px);
     aspect-ratio: 4 / 5;
-    padding: 12px;
-    border-radius: 30px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.04));
-    backdrop-filter: blur(12px);
-    box-shadow:
-        inset -0.4px -0.4px 0 rgba(255, 255, 255, 0.35),
-        inset  0.4px  0.4px 0 rgba(255, 255, 255, 0.05),
-        0 14px 40px rgba(0, 0, 0, 0.22),
-        0 0   28px rgba(230, 184, 79, 0.12);
+    padding: 0;
+    border-radius: 24px;
+    background: none;
+    backdrop-filter: none;
+    box-shadow: none;
     transition: 0.35s ease;
 }
 
 .about-photo-frame:hover {
     transform: translateY(-6px) rotate(-1.2deg);
-    box-shadow:
-        inset -0.4px -0.4px 0 rgba(255, 255, 255, 0.35),
-        inset  0.4px  0.4px 0 rgba(255, 255, 255, 0.05),
-        0 18px 42px rgba(0, 0, 0, 0.22),
-        0 0   34px rgba(230, 184, 79, 0.18);
+    filter: drop-shadow(0 0 18px rgba(230, 184, 79, 0.55))
+            drop-shadow(0 0 40px rgba(230, 184, 79, 0.25));
 }
 
 .about-photo-frame img {
@@ -728,6 +737,16 @@ body.light .experience-column h2 {
     font-size: 1.12rem;
     line-height: 1.8;
     text-align: center;
+}
+
+.curiosity-line {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    letter-spacing: 0.08em;
+    color: var(--accent-color);
+    min-height: 28px;
+    text-align: center;
+    opacity: 0.9;
 }
 
 .skills-grid {
@@ -793,11 +812,6 @@ body.light .experience-column h2 {
 
 .skill-js {
     border-radius: 12px;
-}
-
-@keyframes skillFloat {
-    0%, 100% { transform: translateY(0px);  }
-    50%       { transform: translateY(-4px); }
 }
 
 
@@ -885,9 +899,7 @@ body.light .experience-column h2 {
 .timeline-entry:nth-child(3) { animation-delay: 0.75s; }
 .timeline-entry:nth-child(4) { animation-delay: 1.00s; }
 
-.timeline-marker {
-    display: none;
-}
+.timeline-marker { display: none; }
 
 .timeline-entry-content {
     padding: 10px 18px 10px 22px;
@@ -915,9 +927,7 @@ body.light .experience-column h2 {
     transition: 0.35s ease;
 }
 
-body.light .timeline-entry-content h3 {
-    color: #1f1f1f;
-}
+body.light .timeline-entry-content h3 { color: #1f1f1f; }
 
 .timeline-entry:hover .timeline-entry-content h3 {
     text-shadow:
@@ -968,7 +978,7 @@ body.light .timeline-entry-content h3 {
 
 .contact-form {
     width: min(100%, 720px);
-    margin: 0;
+    margin: 0 0 -10px;
     padding: 22px;
     display: flex;
     flex-direction: column;
@@ -978,7 +988,6 @@ body.light .timeline-entry-content h3 {
     border-radius: 18px;
     backdrop-filter: blur(12px);
     box-shadow: var(--shadow-soft);
-    margin-bottom: -10px;
 }
 
 .contact-form input,
@@ -993,6 +1002,12 @@ body.light .timeline-entry-content h3 {
     font-size: 18px;
     outline: none;
     transition: 0.2s ease;
+}
+
+body.light .contact-form input,
+body.light .contact-form textarea {
+    background: rgba(0, 0, 0, 0.06);
+    border-color: rgba(0, 0, 0, 0.18);
 }
 
 .contact-form input:focus,
@@ -1031,19 +1046,16 @@ body.light .timeline-entry-content h3 {
 
 .contact-email-visible {
     position: relative;
-    margin: 0;
+    margin: 0 0 0 5px;
     font-size: 1.2rem;
     letter-spacing: 0.06em;
     color: var(--accent-color);
     opacity: 0.8;
     cursor: pointer;
     transition: opacity 0.2s ease;
-    margin-left: 5px;
 }
 
-.contact-email-visible:hover {
-    opacity: 1;
-}
+.contact-email-visible:hover { opacity: 1; }
 
 .email-copied-toast {
     position: absolute;
@@ -1077,6 +1089,10 @@ body.light .timeline-entry-content h3 {
     backdrop-filter: blur(10px);
 }
 
+body.light .footer {
+    background: rgba(0, 0, 0, 0.08);
+}
+
 .back-to-top {
     width: 40px;
     height: 48px;
@@ -1105,9 +1121,7 @@ body.light .timeline-entry-content h3 {
     transform: translateY(8px);
 }
 
-.arrow {
-    line-height: 0.6;
-}
+.arrow { line-height: 0.6; }
 
 .footer p {
     margin: 0;
@@ -1220,7 +1234,7 @@ body.light .timeline-entry-content h3 {
 
 
 /* ============================================================
-   RESPONSIVE — TABLET GRANDE (1200px)
+   RESPONSIVE — 1200px
    ============================================================ */
 
 @media (max-width: 1200px) {
@@ -1229,9 +1243,7 @@ body.light .timeline-entry-content h3 {
         gap: 30px;
     }
 
-    .project-center {
-        transform: none;
-    }
+    .project-center { transform: none; }
 
     .project-center:hover,
     .project-center.active {
@@ -1257,13 +1269,11 @@ body.light .timeline-entry-content h3 {
 
 
 /* ============================================================
-   RESPONSIVE — TABLET (900px)
+   RESPONSIVE — 900px
    ============================================================ */
 
 @media (max-width: 900px) {
-    .hero {
-        padding-top: 160px;
-    }
+    .hero { padding-top: 160px; }
 
     .floating-menu {
         gap: 20px;
@@ -1288,9 +1298,7 @@ body.light .timeline-entry-content h3 {
         margin-top: 0;
     }
 
-    .project-center {
-        transform: none;
-    }
+    .project-center { transform: none; }
 
     .about-grid {
         grid-template-columns: 1fr;
@@ -1316,13 +1324,11 @@ body.light .timeline-entry-content h3 {
 
 
 /* ============================================================
-   RESPONSIVE — MÓVIL GRANDE (768px)
+   RESPONSIVE — 768px
    ============================================================ */
 
 @media (max-width: 768px) {
-    :root {
-        --section-inline-padding: 20px;
-    }
+    :root { --section-inline-padding: 20px; }
 
     #themeToggle {
         left: 16px;
@@ -1337,9 +1343,7 @@ body.light .timeline-entry-content h3 {
         font-size: 22px;
     }
 
-    body.light .toggle-circle {
-        transform: translateX(38px);
-    }
+    body.light .toggle-circle { transform: translateX(38px); }
 
     .language-selector {
         left: 108px;
@@ -1374,9 +1378,7 @@ body.light .timeline-entry-content h3 {
         height: 20px;
     }
 
-    .hero-title {
-        font-size: clamp(2.4rem, 11vw, 3.6rem);
-    }
+    .hero-title { font-size: clamp(2.4rem, 11vw, 3.6rem); }
 
     .projects h2,
     .about-text h2,
@@ -1386,9 +1388,7 @@ body.light .timeline-entry-content h3 {
         font-size: clamp(2.4rem, 10vw, 3.5rem);
     }
 
-    .projects {
-        padding-top: calc(var(--section-spacing) + 30px);
-    }
+    .projects { padding-top: calc(var(--section-spacing) + 30px); }
 
     .projects-grid {
         grid-template-columns: 1fr;
@@ -1400,9 +1400,7 @@ body.light .timeline-entry-content h3 {
         margin-top: 0;
     }
 
-    .about-photo-frame {
-        width: min(100%, 220px);
-    }
+    .about-photo-frame { width: min(100%, 220px); }
 
     .skills-grid {
         grid-template-columns: repeat(2, 120px);
@@ -1432,13 +1430,8 @@ body.light .timeline-entry-content h3 {
         padding: 14px 16px;
     }
 
-    .contact-form input {
-        height: 52px;
-    }
-
-    .contact-form textarea {
-        min-height: 180px;
-    }
+    .contact-form input    { height: 52px; }
+    .contact-form textarea { min-height: 180px; }
 
     .contact-form-bottom {
         flex-direction: column;
@@ -1446,34 +1439,19 @@ body.light .timeline-entry-content h3 {
         gap: 12px;
     }
 
-    .contact-form button {
-        align-self: flex-end;
-    }
+    .contact-form button { align-self: flex-end; }
 
     .contact-email-visible {
         font-size: 1rem;
         margin-left: 0;
     }
 
-    .about-text p {
-        font-size: 1.05rem;
-    }
+    .about-text p    { font-size: 1.05rem; }
+    .timeline-points li { font-size: 1rem; }
 
-    .timeline-points li {
-        font-size: 1rem;
-    }
-
-    .timeline-entry-content h3 {
-        font-size: 1.4rem;
-    }
-
-    .timeline-meta {
-        font-size: 15px;
-    }
-
-    .section-intro {
-        font-size: 1rem;
-    }
+    .timeline-entry-content h3 { font-size: 1.4rem; }
+    .timeline-meta             { font-size: 15px; }
+    .section-intro             { font-size: 1rem; }
 
     .form-success-box {
         padding: 24px 28px;
@@ -1483,13 +1461,11 @@ body.light .timeline-entry-content h3 {
 
 
 /* ============================================================
-   RESPONSIVE — MÓVIL PEQUEÑO (480px)
+   RESPONSIVE — 480px
    ============================================================ */
 
 @media (max-width: 480px) {
-    :root {
-        --section-inline-padding: 16px;
-    }
+    :root { --section-inline-padding: 16px; }
 
     #themeToggle {
         width: 74px;
@@ -1502,13 +1478,9 @@ body.light .timeline-entry-content h3 {
         font-size: 20px;
     }
 
-    body.light .toggle-circle {
-        transform: translateX(36px);
-    }
+    body.light .toggle-circle { transform: translateX(36px); }
 
-    .language-selector {
-        left: 100px;
-    }
+    .language-selector { left: 100px; }
 
     .lang-btn {
         width: 74px;
@@ -1537,13 +1509,9 @@ body.light .timeline-entry-content h3 {
         height: 58px;
     }
 
-    .floating-menu a {
-        font-size: 0.9rem;
-    }
+    .floating-menu a { font-size: 0.9rem; }
 
-    .hero-title {
-        font-size: clamp(2rem, 12vw, 3rem);
-    }
+    .hero-title { font-size: clamp(2rem, 12vw, 3rem); }
 
     .projects h2,
     .about-text h2,
@@ -1558,47 +1526,23 @@ body.light .timeline-entry-content h3 {
         border-radius: 22px;
     }
 
-    .project-card h3 {
-        font-size: 1.6rem;
-    }
+    .project-card h3 { font-size: 1.6rem; }
+    .project-card p  { font-size: 1rem; }
 
-    .project-card p {
-        font-size: 1rem;
-    }
-
-    .about-photo-frame {
-        width: min(100%, 180px);
-    }
-
-    .about-text p {
-        font-size: 1rem;
-    }
+    .about-photo-frame { width: min(100%, 180px); }
+    .about-text p      { font-size: 1rem; }
 
     .skills-grid {
         grid-template-columns: repeat(2, 110px);
         gap: 30px;
     }
 
-    .skill-card img {
-        width: 100px;
-        height: 100px;
-    }
+    .skill-card img  { width: 100px; height: 100px; }
+    .skill-card span { font-size: 0.9rem; }
 
-    .skill-card span {
-        font-size: 0.9rem;
-    }
-
-    .timeline-entry-content h3 {
-        font-size: 1.25rem;
-    }
-
-    .timeline-meta {
-        font-size: 14px;
-    }
-
-    .timeline-points li {
-        font-size: 0.95rem;
-    }
+    .timeline-entry-content h3 { font-size: 1.25rem; }
+    .timeline-meta             { font-size: 14px; }
+    .timeline-points li        { font-size: 0.95rem; }
 
     .contact-form {
         border-radius: 14px;
@@ -1610,52 +1554,38 @@ body.light .timeline-entry-content h3 {
         font-size: 15px;
     }
 
-    .contact-email-visible {
-        font-size: 0.9rem;
-    }
-
-    .success-icon {
-        font-size: 80px;
-    }
-
-    .footer p {
-        font-size: 13px;
-    }
+    .contact-email-visible { font-size: 0.9rem; }
+    .success-icon          { font-size: 80px; }
+    .footer p              { font-size: 13px; }
 }
 
 
 /* ============================================================
-   RESPONSIVE — MÓVIL MUY PEQUEÑO (360px)
+   RESPONSIVE — 360px
    ============================================================ */
 
 @media (max-width: 360px) {
-    .hero-title {
-        font-size: clamp(1.8rem, 13vw, 2.6rem);
-    }
-
-    .floating-menu a {
-        font-size: 0.82rem;
-    }
+    .hero-title    { font-size: clamp(1.8rem, 13vw, 2.6rem); }
+    .floating-menu a { font-size: 0.82rem; }
 
     .skills-grid {
         grid-template-columns: repeat(2, 90px);
         gap: 24px;
     }
 
-    .skill-card img {
-        width: 84px;
-        height: 84px;
-    }
-
-    .project-card {
-        height: 380px;
-    }
+    .skill-card img { width: 84px; height: 84px; }
+    .project-card   { height: 380px; }
 }
 
 
 /* ============================================================
    KEYFRAMES
    ============================================================ */
+
+@keyframes skillFloat {
+    0%, 100% { transform: translateY(0px);  }
+    50%       { transform: translateY(-4px); }
+}
 
 @keyframes textGlow {
     0%,  100% {
