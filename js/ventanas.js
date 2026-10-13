@@ -4,14 +4,14 @@ const escritorio = document.getElementById("escritorio");
 
 const pantallaMovil = window.matchMedia("(max-width: 900px)");
 
-// Posición inicial de cada ventana (en %)
+// Posición inicial de las ventanas que salen al entrar (en %)
 const posiciones = {
-    "inicio":      { x: 8, y: 15.5 },
-    "sobre-mi":    { x: 62.5, y: 3 },
-    "proyectos":   { x: 9, y: 3 },
-    "experiencia": { x: 17, y: 5 },
-    "contacto":    { x: 25, y: 7 },
+    "inicio":   { x: 8, y: 15.5 },
+    "sobre-mi": { x: 62.5, y: 3 },
 };
+
+// Estas se abren siempre en el centro de la pantalla
+const ventanasCentradas = ["proyectos", "experiencia", "contacto"];
 
 // Ventanas abiertas. La última es la que está delante
 let ordenVentanas = ["sobre-mi", "inicio"];
@@ -25,6 +25,19 @@ function colocarVentanas() {
         ventana.style.left = "max(" + posiciones[id].x + "%, 130px)";
         ventana.style.top = posiciones[id].y + "%";
     }
+}
+
+function centrarVentana(ventana) {
+    const izquierda = (escritorio.clientWidth - ventana.offsetWidth) / 2;
+    const arriba = (escritorio.clientHeight - ventana.offsetHeight) / 2;
+
+    posiciones[ventana.id] = {
+        x: (Math.max(izquierda, 0) / escritorio.clientWidth) * 100,
+        y: (Math.max(arriba, 0) / escritorio.clientHeight) * 100,
+    };
+
+    ventana.style.left = posiciones[ventana.id].x + "%";
+    ventana.style.top = posiciones[ventana.id].y + "%";
 }
 
 function actualizarCapas() {
@@ -52,7 +65,14 @@ function abrirVentana(id) {
         return;
     }
 
+    // Si estaba cerrada y es de las centradas, se coloca en el centro
+    const estabaCerrada = ventana.hidden;
     ventana.hidden = false;
+
+    if (estabaCerrada && ventanasCentradas.includes(id)) {
+        centrarVentana(ventana);
+    }
+
     traerDelante(id);
 }
 
