@@ -1,15 +1,492 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Laura Buscato</title>
-    <meta name="description" content="Laura Buscato - Web Developer Portfolio" />
-    <link rel="icon" type="image/x-icon" href="/favicon.svg" />
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+        <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+        <title>Laura Buscató — Desarrolladora web</title>
+        <meta
+            name="description"
+            content="Portfolio de Laura Buscató, desarrolladora web frontend. Webs limpias, modernas e interactivas con HTML, CSS y JavaScript."
+        />
+        <meta name="theme-color" content="#F1E8DC" />
 
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+        <!-- Al compartir el enlace en redes -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://laurabuscato.com/" />
+        <meta property="og:site_name" content="Laura Buscató" />
+        <meta property="og:title" content="Laura Buscató — Desarrolladora web" />
+        <meta property="og:description" content="Webs limpias, modernas e interactivas. Echa un vistazo a mi portfolio." />
+        <meta property="og:image" content="https://laurabuscato.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Laura Buscató, desarrolladora web" />
+        <meta property="og:locale" content="es_ES" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Laura Buscató — Desarrolladora web" />
+        <meta name="twitter:description" content="Webs limpias, modernas e interactivas. Echa un vistazo a mi portfolio." />
+        <meta name="twitter:image" content="https://laurabuscato.com/og-image.jpg" />
+
+        <!-- Fuentes -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+        />
+
+        <!-- Estilos -->
+        <link rel="stylesheet" href="css/variables.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/barra-superior.css" />
+        <link rel="stylesheet" href="css/escritorio.css" />
+        <link rel="stylesheet" href="css/ventanas.css" />
+        <link rel="stylesheet" href="css/inicio.css" />
+        <link rel="stylesheet" href="css/sobre-mi.css" />
+        <link rel="stylesheet" href="css/proyectos.css" />
+        <link rel="stylesheet" href="css/experiencia.css" />
+        <link rel="stylesheet" href="css/contacto.css" />
+        <link rel="stylesheet" href="css/movil.css" />
+    </head>
+
+    <body>
+        <!-- ---------- Barra de arriba ---------- -->
+        <header class="barra-superior mono">
+            <div class="barra-izquierda">
+                <button type="button" class="barra-nombre" data-abrir="inicio">
+                    <span class="punto" aria-hidden="true">●</span> laura buscató
+                </button>
+            </div>
+
+            <div class="barra-derecha">
+                <div class="selector-idioma" role="group" aria-label="Idioma">
+                    <button type="button" data-idioma="es">es</button>
+                    <button type="button" data-idioma="ca">ca</button>
+                    <button type="button" data-idioma="en">en</button>
+                </div>
+
+                <button type="button" class="boton-tema" id="boton-tema">
+                    <span id="tema-icono" aria-hidden="true">☾</span>
+                    <span class="texto-tema" id="tema-texto">oscuro</span>
+                </button>
+
+                <a class="enlace-red" href="https://github.com/laubuscato" target="_blank" rel="noopener noreferrer">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.85 10.95.57.1.78-.25.78-.55v-1.9c-3.19.69-3.86-1.53-3.86-1.53-.52-1.32-1.28-1.67-1.28-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.25 3.32.96.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.07 0 0 .96-.31 3.15 1.18A10.9 10.9 0 0112 6.8c.97.01 1.94.13 2.85.38 2.18-1.49 3.14-1.18 3.14-1.18.63 1.6.24 2.78.12 3.07.74.81 1.18 1.84 1.18 3.1 0 4.43-2.68 5.4-5.24 5.69.41.36.77 1.08.77 2.18v3.23c0 .3.21.66.79.55A11.51 11.51 0 0023.5 12c0-6.35-5.15-11.5-11.5-11.5z"
+                        />
+                    </svg>
+                    GitHub
+                </a>
+                <a class="enlace-red" href="https://linkedin.com/in/laurabuscato" target="_blank" rel="noopener noreferrer">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M4.98 3.5C4.98 4.88 3.86 6 2.49 6S0 4.88 0 3.5 1.11 1 2.49 1s2.49 1.12 2.49 2.5zM.23 8h4.52v14H.23V8zm7.98 0h4.33v1.92h.06c.6-1.14 2.06-2.33 4.24-2.33 4.53 0 5.37 2.98 5.37 6.85V22h-4.51v-6.86c0-1.64-.03-3.75-2.29-3.75-2.3 0-2.65 1.8-2.65 3.64V22H8.21V8z"
+                        />
+                    </svg>
+                    LinkedIn
+                </a>
+                <span class="reloj" id="reloj"></span>
+            </div>
+        </header>
+
+        <!-- ---------- Escritorio ---------- -->
+        <main class="escritorio" id="escritorio">
+            <nav class="iconos mono" data-i18n-aria="secciones" aria-label="Secciones">
+                <button type="button" class="icono icono-inicio" data-abrir="inicio">
+                    <span class="dibujo dibujo-cuadrado color-mostaza" aria-hidden="true">
+                        <svg
+                            width="22"
+                            height="22"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="M4 11l8-7 8 7" />
+                            <path d="M6 9.5V20h12V9.5" />
+                            <path d="M10 20v-5h4v5" />
+                        </svg>
+                    </span>
+                    <span class="icono-nombre" data-i18n="menuInicio">inicio</span>
+                </button>
+
+                <button type="button" class="icono" data-abrir="proyectos">
+                    <span class="dibujo dibujo-carpeta" aria-hidden="true"></span>
+                    <span class="icono-nombre" data-i18n="menuProyectos">proyectos</span>
+                </button>
+
+                <button type="button" class="icono" data-abrir="sobre-mi">
+                    <span class="dibujo dibujo-redondo color-terracota" aria-hidden="true">
+                        <svg
+                            width="22"
+                            height="22"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                        >
+                            <circle cx="12" cy="9" r="4" />
+                            <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" />
+                        </svg>
+                    </span>
+                    <span class="icono-nombre" data-i18n="menuSobreMi">sobre mí</span>
+                </button>
+
+                <button type="button" class="icono" data-abrir="experiencia">
+                    <span class="dibujo dibujo-documento" aria-hidden="true"><span></span><span></span><span></span></span>
+                    <span class="icono-nombre" data-i18n="menuExperiencia">experiencia</span>
+                </button>
+
+                <button type="button" class="icono" data-abrir="contacto">
+                    <span class="dibujo dibujo-cuadrado color-melocoton" aria-hidden="true">
+                        <svg
+                            width="22"
+                            height="22"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <path d="M3 7l9 6 9-6" />
+                        </svg>
+                    </span>
+                    <span class="icono-nombre" data-i18n="menuContacto">contacto</span>
+                </button>
+
+                                <a class="icono" href="./Laura-Buscato-CV.pdf" download data-i18n-title="descargarCv" title="Descargar CV (PDF)">
+                    <span class="dibujo dibujo-pdf" aria-hidden="true">PDF</span>
+                    <span class="icono-nombre">cv.pdf</span>
+                </a>
+            </nav>
+
+            <!-- ---------- Inicio ---------- -->
+            <section class="ventana ventana-inicio" id="inicio" aria-label="inicio.txt">
+                <div class="ventana-barra mono">
+                    <span>inicio.txt</span>
+                    <button type="button" class="ventana-cerrar" data-cerrar="inicio" data-i18n-aria="cerrar" aria-label="Cerrar">✕</button>
+                </div>
+                <div class="ventana-contenido contenido-inicio">
+                    <p class="mono suave pequeno">~/ <span id="saludo"></span></p>
+                    <h1 class="titulo serif">
+                        <span class="titulo-linea titulo-linea-1" id="titulo-linea-1"></span>
+                        <span class="titulo-linea titulo-linea-2" id="titulo-linea-2"></span>
+                    </h1>
+                    <p class="intro" data-i18n="intro">
+                        Creo webs limpias, modernas e interactivas, cuidando cada detalle para ofrecer una buena experiencia de usuario.
+                        Ahora mismo busco mi primera oportunidad para crecer dentro de un equipo.
+                    </p>
+                    <div class="redes mono">
+                        <a class="boton-red" href="https://github.com/laubuscato" target="_blank" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.85 10.95.57.1.78-.25.78-.55v-1.9c-3.19.69-3.86-1.53-3.86-1.53-.52-1.32-1.28-1.67-1.28-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.25 3.32.96.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.07 0 0 .96-.31 3.15 1.18A10.9 10.9 0 0112 6.8c.97.01 1.94.13 2.85.38 2.18-1.49 3.14-1.18 3.14-1.18.63 1.6.24 2.78.12 3.07.74.81 1.18 1.84 1.18 3.1 0 4.43-2.68 5.4-5.24 5.69.41.36.77 1.08.77 2.18v3.23c0 .3.21.66.79.55A11.51 11.51 0 0023.5 12c0-6.35-5.15-11.5-11.5-11.5z"
+                                />
+                            </svg>
+                            GitHub<span aria-hidden="true">↗</span>
+                        </a>
+                        <a class="boton-red" href="https://linkedin.com/in/laurabuscato" target="_blank" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M4.98 3.5C4.98 4.88 3.86 6 2.49 6S0 4.88 0 3.5 1.11 1 2.49 1s2.49 1.12 2.49 2.5zM.23 8h4.52v14H.23V8zm7.98 0h4.33v1.92h.06c.6-1.14 2.06-2.33 4.24-2.33 4.53 0 5.37 2.98 5.37 6.85V22h-4.51v-6.86c0-1.64-.03-3.75-2.29-3.75-2.3 0-2.65 1.8-2.65 3.64V22H8.21V8z"
+                                />
+                            </svg>
+                            LinkedIn<span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ---------- Sobre mí ---------- -->
+            <section class="ventana ventana-sobre-mi" id="sobre-mi" aria-label="sobre-mi">
+                <div class="ventana-barra mono">
+                    <span>sobre-mi</span>
+                    <button type="button" class="ventana-cerrar" data-cerrar="sobre-mi" data-i18n-aria="cerrar" aria-label="Cerrar">
+                        ✕
+                    </button>
+                </div>
+                <div class="ventana-contenido contenido-sobre-mi">
+                    <div class="perfil">
+                        <img src="img/foto-cv.webp" alt="Laura Buscató" class="perfil-foto" />
+                        <div>
+                            <p class="serif perfil-nombre">Laura Buscató</p>
+                            <p class="mono suave pequeno" data-i18n="puesto">Desarrolladora web</p>
+                        </div>
+                    </div>
+                    <div class="sobre-mi-texto">
+                        <p data-i18n="sobreMi1">
+                            Soy Laura Buscató, desarrolladora web interesada en crear páginas limpias, modernas e interactivas, cuidando
+                            cada detalle para ofrecer una buena experiencia al usuario.
+                        </p>
+                        <p class="suave" data-i18n="sobreMi2">
+                            Disfruto aprendiendo nuevas tecnologías y aplicándolas en mis proyectos, mejorando con cada uno de ellos.
+                        </p>
+                        <p class="suave" data-i18n="sobreMi3">
+                            Mi objetivo es seguir formándome y creciendo como desarrolladora, avanzando poco a poco cada día.
+                        </p>
+                    </div>
+                    <p class="curiosidad mono"><span id="curiosidad"></span><span class="cursor" aria-hidden="true"></span></p>
+                    <div class="habilidades">
+                        <p class="mono suave etiqueta" data-i18n="habilidades">Habilidades</p>
+                        <div class="habilidades-lista mono">
+                            <span class="habilidad color-terracota"><img src="img/html.png" alt="" />HTML</span>
+                            <span class="habilidad color-lavanda"><img src="img/css.png" alt="" />CSS</span>
+                            <span class="habilidad color-mostaza"><img src="img/js.png" alt="" />JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ---------- Proyectos ---------- -->
+            <section class="ventana ventana-proyectos" id="proyectos" aria-label="~/proyectos" hidden>
+                <div class="ventana-barra mono">
+                    <span
+                        >~/proyectos <span class="suave">— <span data-i18n="numeroProyectos">3 elementos</span></span></span
+                    >
+                    <button type="button" class="ventana-cerrar" data-cerrar="proyectos" data-i18n-aria="cerrar" aria-label="Cerrar">
+                        ✕
+                    </button>
+                </div>
+                <div class="ventana-contenido contenido-proyectos">
+                    <!-- Proyecto destacado: Velaure -->
+                    <article class="destacado">
+                        <div class="destacado-capturas">
+                            <div class="navegador">
+                                <div class="navegador-barra mono" aria-hidden="true">
+                                    <span class="navegador-punto"></span><span class="navegador-punto"></span
+                                    ><span class="navegador-punto"></span>
+                                    <span class="navegador-direccion"
+                                        >velaure · <span id="captura-nombre" data-i18n="capturaPortada">Portada</span></span
+                                    >
+                                </div>
+                                <img src="img/velaure.webp" alt="Velaure" class="navegador-captura" id="captura-grande" />
+                            </div>
+                            <div class="miniaturas">
+                                <button
+                                    type="button"
+                                    class="miniatura activa"
+                                    aria-pressed="true"
+                                    data-captura="img/velaure.webp"
+                                    data-nombre="capturaPortada"
+                                >
+                                    <img src="img/velaure.webp" alt="" />
+                                    <span class="mono" data-i18n="capturaPortada">Portada</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="miniatura"
+                                    aria-pressed="false"
+                                    data-captura="img/velaure-habitaciones.webp"
+                                    data-nombre="capturaHabitaciones"
+                                >
+                                    <img src="img/velaure-habitaciones.webp" alt="" loading="lazy" />
+                                    <span class="mono" data-i18n="capturaHabitaciones">Buscador de habitaciones</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="destacado-info">
+                            <p class="mono proyecto-etiqueta">
+                                <span data-i18n="destacado">Proyecto destacado</span> ·
+                                <span data-i18n="etiquetaVelaure">Web de hotel + reservas</span>
+                            </p>
+                            <h2 class="serif destacado-titulo">Velaure</h2>
+                            <p class="destacado-descripcion" data-i18n="descripcionVelaure">
+                                Web de un hotel de lujo ficticio en la Costa Brava, solo para adultos. La hice pensando en lo que veo cada
+                                día en recepción: cómo se busca una habitación, cómo se calcula el precio de una estancia y qué datos se
+                                piden para confirmar una reserva.
+                            </p>
+                            <p class="mono suave etiqueta" data-i18n="queHace">Qué hace</p>
+                            <ul class="destacado-puntos">
+                                <li data-i18n="velaurePunto1">
+                                    Buscador por fechas y adultos; las habitaciones ya reservadas dejan de salir.
+                                </li>
+                                <li data-i18n="velaurePunto2">
+                                    Precio calculado noche a noche según la temporada, con régimen y Pack Romántico.
+                                </li>
+                                <li data-i18n="velaurePunto3">
+                                    Reserva con código, que luego se puede consultar o cancelar en “Mi reserva”.
+                                </li>
+                            </ul>
+                            <div class="tecnologias mono">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span>
+                            </div>
+                            <!-- Enlaces de Velaure (pendiente)
+                            <div class="destacado-enlaces mono">
+                                <a class="boton-oscuro" href="ENLACE-DEMO" target="_blank" rel="noopener noreferrer"><span data-i18n="demo">demo</span> ↗</a>
+                                <a class="boton-claro" href="ENLACE-GITHUB" target="_blank" rel="noopener noreferrer"><span data-i18n="codigo">código</span> ↗</a>
+                            </div>
+                            -->
+                        </div>
+                    </article>
+
+                    <!-- Próximos proyectos -->
+                    <p class="mono suave etiqueta proximos-titulo" data-i18n="proximos">Próximos proyectos</p>
+                    <div class="proximos">
+                        <article class="proximo">
+                            <p class="proximo-estado mono">
+                                <span class="punto-parpadeo" aria-hidden="true"></span><span data-i18n="etiquetaEnCurso">En curso</span>
+                            </p>
+                            <h3 class="serif" data-i18n="nombreEnCurso">Proyecto en curso</h3>
+                            <p class="suave" data-i18n="descripcionEnCurso">Estoy trabajando en él ahora mismo. Muy pronto estará aquí.</p>
+                        </article>
+                        <article class="proximo">
+                            <p class="proximo-estado mono">
+                                <span class="punto-parpadeo" aria-hidden="true"></span><span data-i18n="etiquetaSiguiente">Siguiente</span>
+                            </p>
+                            <h3 class="serif" data-i18n="nombreSiguiente">Próximo proyecto</h3>
+                            <p class="suave" data-i18n="descripcionSiguiente">Ya está pensado. Llegará después del que tengo en curso.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ---------- Experiencia ---------- -->
+            <section class="ventana ventana-experiencia" id="experiencia" aria-label="experiencia.log" hidden>
+                <div class="ventana-barra mono">
+                    <span>experiencia.log</span>
+                    <button type="button" class="ventana-cerrar" data-cerrar="experiencia" data-i18n-aria="cerrar" aria-label="Cerrar">
+                        ✕
+                    </button>
+                </div>
+                <div class="ventana-contenido contenido-experiencia">
+                    <p class="mono suave etiqueta" data-i18n="experiencia">Experiencia</p>
+                    <article class="entrada entrada-actual">
+                        <div class="entrada-cabecera">
+                            <h3 class="serif" data-i18n="trabajoTitulo">Frontend Developer</h3>
+                            <span class="mono suave pequeno" data-i18n="trabajoFecha">actualidad</span>
+                        </div>
+                        <p class="suave">
+                            <span data-i18n="trabajoTexto1"
+                                >Desarrollando proyectos personales centrados en la calidad del frontend, el diseño de interacción y el
+                                responsive.</span
+                            >
+                            <span data-i18n="trabajoTexto2"
+                                >Mejorando constantemente a través de la práctica, la experimentación y el aprendizaje continuo.</span
+                            >
+                        </p>
+                    </article>
+
+                    <p class="mono suave etiqueta" data-i18n="estudios">Estudios</p>
+                    <article class="entrada">
+                        <div class="entrada-cabecera">
+                            <h3 class="serif" data-i18n="estudio1Titulo">Desarrollo de Aplicaciones Web</h3>
+                            <span class="mono suave pequeno" data-i18n="estudio1Fecha">2024 — actualidad</span>
+                        </div>
+                        <p class="mono pequeno entrada-centro">Linkia FP</p>
+                        <p class="suave">
+                            <span data-i18n="estudio1Texto1"
+                                >Formación centrada en desarrollo web moderno y arquitectura de aplicaciones.</span
+                            >
+                            <span data-i18n="estudio1Texto2"
+                                >Aprendizaje de frontend, backend y bases de datos mediante proyectos prácticos.</span
+                            >
+                        </p>
+                    </article>
+                    <article class="entrada">
+                        <div class="entrada-cabecera">
+                            <h3 class="serif" data-i18n="estudio2Titulo">Animación 3D, Juegos y Entornos Interactivos</h3>
+                            <span class="mono suave pequeno" data-i18n="estudio2Fecha">2017 — 2020</span>
+                        </div>
+                        <p class="mono pequeno entrada-centro">CIFOG</p>
+                        <p class="suave">
+                            <span data-i18n="estudio2Texto1"
+                                >Formación creativa y técnica en producción digital y medios interactivos.</span
+                            >
+                            <span data-i18n="estudio2Texto2"
+                                >Experiencia con diseño visual, herramientas multimedia y flujos de trabajo interactivos.</span
+                            >
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- Contacto ---------- -->
+            <section class="ventana ventana-contacto" id="contacto" aria-label="contacto.app" hidden>
+                <div class="ventana-barra mono">
+                    <span>contacto.app</span>
+                    <button type="button" class="ventana-cerrar" data-cerrar="contacto" data-i18n-aria="cerrar" aria-label="Cerrar">
+                        ✕
+                    </button>
+                </div>
+                <div class="ventana-contenido contenido-contacto">
+                    <h2 class="serif contacto-titulo">
+                        <span data-i18n="contactoTitulo1">Trabajemos</span> <em data-i18n="contactoTitulo2">juntos.</em>
+                    </h2>
+                    <p class="mono contacto-email"><a href="mailto:laubuscato@gmail.com">laubuscato@gmail.com</a></p>
+
+                    <form class="formulario" id="formulario" action="https://formspree.io/f/xzdjbrlg" method="POST">
+                        <div class="formulario-fila">
+                            <label class="mono"
+                                ><span data-i18n="campoNombre">Nombre</span><input type="text" name="name" autocomplete="name" required
+                            /></label>
+                            <label class="mono"
+                                ><span data-i18n="campoEmail">Email</span><input type="email" name="email" autocomplete="email" required
+                            /></label>
+                        </div>
+                        <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portfolio" />
+                        <label class="mono"
+                            ><span data-i18n="campoMensaje">Mensaje</span><textarea name="message" rows="4" required></textarea>
+                        </label>
+                        <p class="formulario-error" id="formulario-error" data-i18n="mensajeError" hidden>
+                            Algo ha fallado. Puedes escribirme directamente por email.
+                        </p>
+                        <button type="submit" class="boton-enviar mono" id="boton-enviar" data-i18n="botonEnviar">Enviar mensaje →</button>
+                    </form>
+
+                    <div class="formulario-ok" id="formulario-ok" role="status" hidden>
+                        <span class="ok-icono" aria-hidden="true">✓</span>
+                        <div>
+                            <p class="ok-titulo" data-i18n="mensajeEnviado">Mensaje enviado</p>
+                            <p class="suave" data-i18n="mensajeEnviadoTexto">Tu mensaje se ha enviado correctamente.</p>
+                            <button type="button" class="mono boton-pequeno" id="boton-ok">OK</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <p class="pista mono"><span data-i18n="pista">Abre los iconos para explorar</span> · laura buscató © 2026</p>
+        </main>
+
+        <!-- ---------- Píldora del email ---------- -->
+        <div class="pildora">
+            <button type="button" class="pildora-icono" data-abrir="contacto" data-i18n-aria="abrirContacto" aria-label="Abrir contacto">
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                >
+                    <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z" />
+                </svg>
+            </button>
+            <button type="button" class="pildora-email mono" id="copiar-email" data-i18n-title="copiarEmail" title="Pulsa para copiar">
+                laubuscato@gmail.com
+                <span class="aviso-copiado" id="aviso-copiado" data-i18n="copiado" role="status" hidden>✓ Correo copiado</span>
+            </button>
+        </div>
+
+        <!-- JavaScript (el orden importa: main.js siempre el último) -->
+        <script src="js/traducciones.js"></script>
+        <script src="js/idioma.js"></script>
+        <script src="js/tema.js"></script>
+        <script src="js/reloj.js"></script>
+        <script src="js/animaciones.js"></script>
+        <script src="js/ventanas.js"></script>
+        <script src="js/proyectos.js"></script>
+        <script src="js/contacto.js"></script>
+        <script src="js/main.js"></script>
+    </body>
 </html>

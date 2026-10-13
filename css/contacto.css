@@ -1,0 +1,210 @@
+/* Ventana de contacto y píldora del email */
+
+/* ---------- Contenido ---------- */
+
+.contenido-contacto {
+    padding: 26px 28px 28px;
+}
+
+.contacto-titulo {
+    font-size: 44px;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.contacto-titulo em {
+    color: var(--terracota);
+}
+
+.contacto-email {
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.contacto-email a {
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--tinta);
+}
+
+.contacto-email a:hover {
+    color: var(--terracota);
+    border-color: var(--terracota);
+}
+
+/* ---------- Formulario ---------- */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-fila {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 11.5px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: var(--letra);
+    font-size: 15px;
+    background: var(--campo);
+    border: 1.5px solid var(--tinta);
+    border-radius: 7px;
+    outline: none;
+}
+
+.formulario textarea {
+    resize: none;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    box-shadow: 0 0 0 3px var(--foco);
+}
+
+.boton-enviar {
+    align-self: flex-start;
+    min-height: 46px;
+    padding: 0 22px;
+    background: var(--tinta);
+    color: var(--ventana);
+    border: 2px solid var(--tinta);
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.boton-enviar:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 var(--terracota);
+}
+
+.boton-enviar:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.formulario-error {
+    font-size: 13.5px;
+    color: var(--terracota);
+}
+
+/* ---------- Mensaje de "enviado" ---------- */
+
+.formulario-ok {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 22px;
+    background: var(--suave);
+    border: 1.5px solid var(--tinta);
+    border-radius: 8px;
+}
+
+.ok-icono {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--melocoton-claro);
+    border: 1.5px solid var(--tinta);
+    border-radius: 50%;
+}
+
+.ok-titulo {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.formulario-ok .suave {
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.boton-pequeno {
+    padding: 6px 14px;
+    font-size: 12.5px;
+    background: var(--ventana);
+    border: 1.5px solid var(--tinta);
+    border-radius: 6px;
+}
+
+/* ---------- Píldora con el email ---------- */
+
+.pildora {
+    position: fixed;
+    right: 24px;
+    bottom: 20px;
+    z-index: 95;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 18px 5px 5px;
+    background: var(--ventana);
+    border: 2px solid var(--tinta);
+    border-radius: 999px;
+    box-shadow: 4px 4px 0 var(--tinta);
+}
+
+.pildora-icono {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--terracota);
+    color: var(--ventana);
+    border: 2px solid var(--tinta);
+    border-radius: 50%;
+    transition: transform 0.15s;
+}
+
+.pildora-icono:hover {
+    transform: scale(1.06);
+}
+
+.pildora-email {
+    position: relative;
+    padding: 0;
+    background: none;
+    border: 0;
+    font-size: 13.5px;
+    font-weight: 500;
+}
+
+.pildora-email:hover {
+    color: var(--terracota);
+}
+
+.aviso-copiado {
+    position: absolute;
+    bottom: calc(100% + 14px);
+    right: 0;
+    padding: 4px 10px;
+    white-space: nowrap;
+    background: var(--tinta);
+    color: var(--ventana);
+    border-radius: 6px;
+    font-size: 12px;
+    animation: aparecer-aviso 0.2s ease-out;
+}
+
+@keyframes aparecer-aviso {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+}

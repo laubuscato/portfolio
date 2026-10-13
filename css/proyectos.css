@@ -1,0 +1,274 @@
+/* Ventana de proyectos */
+
+/* ---------- Contenido ---------- */
+
+.contenido-proyectos {
+    padding: 22px;
+}
+
+.proyecto-etiqueta {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--terracota);
+}
+
+/* ---------- Proyecto destacado ---------- */
+
+.destacado {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 28px;
+    padding: 18px 20px;
+    border: 2px solid var(--tinta);
+    border-radius: 10px;
+    background: var(--suave);
+}
+
+.destacado-capturas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* ---------- Captura dentro de una ventana de navegador ---------- */
+
+.navegador {
+    border: 2px solid var(--tinta);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--ventana);
+    box-shadow: 4px 4px 0 var(--tinta);
+}
+
+.navegador-barra {
+    height: 28px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border-bottom: 1.5px solid var(--tinta);
+    background: var(--barra);
+    font-size: 11px;
+    color: var(--texto-suave);
+}
+
+.navegador-punto {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 1.5px solid var(--tinta);
+}
+
+.navegador-direccion {
+    margin-left: 6px;
+    text-transform: lowercase;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.navegador-captura {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* ---------- Miniaturas para cambiar de captura ---------- */
+
+.miniaturas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.miniatura {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px 5px 5px;
+    background: var(--ventana);
+    border: 1.5px solid var(--linea);
+    border-radius: 7px;
+    text-align: left;
+    font-size: 11.5px;
+    transition: border-color 0.15s;
+}
+
+.miniatura img {
+    width: 54px;
+    height: 34px;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 4px;
+    border: 1px solid var(--linea);
+}
+
+.miniatura:hover,
+.miniatura.activa {
+    border-color: var(--tinta);
+}
+
+.miniatura.activa {
+    box-shadow: 2px 2px 0 var(--tinta);
+}
+
+/* ---------- Información del proyecto ---------- */
+
+.destacado-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.destacado-titulo {
+    font-size: 54px;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+}
+
+.destacado-descripcion {
+    font-size: 15px;
+    color: var(--texto-suave);
+}
+
+.destacado-info .etiqueta {
+    margin-top: 2px;
+}
+
+.destacado-puntos {
+    margin: -4px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.destacado-puntos li {
+    position: relative;
+    padding-left: 20px;
+}
+
+.destacado-puntos li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--terracota);
+    font-family: var(--letra-codigo);
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 11.5px;
+}
+
+.tecnologias span {
+    padding: 3px 9px;
+    background: var(--ventana);
+    border: 1.5px solid var(--tinta);
+    border-radius: 999px;
+}
+
+/* ---------- Botones de demo y código ---------- */
+
+.destacado-enlaces {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 4px;
+}
+
+.boton-oscuro,
+.boton-claro {
+    min-height: 44px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid var(--tinta);
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.boton-oscuro {
+    background: var(--tinta);
+    color: var(--ventana);
+}
+
+.boton-claro {
+    background: var(--ventana);
+}
+
+.boton-oscuro:hover,
+.boton-claro:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--terracota);
+}
+
+/* ---------- Próximos proyectos ---------- */
+
+.proximos-titulo {
+    margin: 18px 0 10px;
+}
+
+.proximos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.proximo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    border: 1.5px dashed var(--tinta);
+    border-radius: 10px;
+    font-size: 13.5px;
+}
+
+.proximo h3 {
+    font-size: 26px;
+    line-height: 1;
+}
+
+.proximo .suave {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.proximo-estado {
+    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.punto-parpadeo {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--mostaza);
+    animation: latir 1.6s ease-in-out infinite;
+}
+
+@keyframes latir {
+    50% { opacity: 0.3; }
+}

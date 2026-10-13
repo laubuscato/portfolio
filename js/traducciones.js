@@ -1,0 +1,298 @@
+// Textos de la web en español, catalán e inglés
+// En el HTML se usan con data-i18n="nombreDelTexto"
+
+const traducciones = {
+
+    // ---------- Español ----------
+    es: {
+        // Barra de arriba y escritorio
+        menuInicio: "inicio",
+        menuProyectos: "proyectos",
+        menuSobreMi: "sobre mí",
+        menuExperiencia: "experiencia",
+        menuContacto: "contacto",
+        secciones: "Secciones",
+        pista: "Abre los iconos para explorar",
+        cerrar: "Cerrar",
+        cambiarAClaro: "Cambiar a modo claro",
+        cambiarAOscuro: "Cambiar a modo oscuro",
+        temaClaro: "claro",
+        temaOscuro: "oscuro",
+        descargarCv: "Descargar CV (PDF)",
+
+        // Inicio
+        saludoManana: "buenos días",
+        saludoTarde: "buenas tardes",
+        saludoNoche: "buenas noches",
+        titulo1: "Hola, soy Laura.",
+        titulo2: "Desarrolladora web.",
+        intro: "Creo webs limpias, modernas e interactivas, cuidando cada detalle para ofrecer una buena experiencia de usuario. Ahora mismo busco mi primera oportunidad para crecer dentro de un equipo.",
+
+        // Sobre mí
+        puesto: "Desarrolladora web",
+        sobreMi1: "Soy Laura Buscató, desarrolladora web interesada en crear páginas limpias, modernas e interactivas, cuidando cada detalle para ofrecer una buena experiencia al usuario.",
+        sobreMi2: "Disfruto aprendiendo nuevas tecnologías y aplicándolas en mis proyectos, mejorando con cada uno de ellos.",
+        sobreMi3: "Mi objetivo es seguir formándome y creciendo como desarrolladora, avanzando poco a poco cada día.",
+        habilidades: "Habilidades",
+
+        // Proyectos
+        numeroProyectos: "3 elementos",
+        destacado: "Proyecto destacado",
+        etiquetaVelaure: "Web de hotel + reservas",
+        nombreVelaure: "Velaure",
+        descripcionVelaure: "Web de un hotel de lujo ficticio en la Costa Brava, solo para adultos. La hice pensando en lo que veo cada día en recepción: cómo se busca una habitación, cómo se calcula el precio de una estancia y qué datos se piden para confirmar una reserva.",
+        queHace: "Qué hace",
+        velaurePunto1: "Buscador por fechas y adultos; las habitaciones ya reservadas dejan de salir.",
+        velaurePunto2: "Precio calculado noche a noche según la temporada, con régimen y Pack Romántico.",
+        velaurePunto3: "Reserva con código, que luego se puede consultar o cancelar en “Mi reserva”.",
+        capturaPortada: "Portada",
+        capturaHabitaciones: "Buscador de habitaciones",
+        demo: "demo",
+        codigo: "código",
+        proximos: "Próximos proyectos",
+        etiquetaEnCurso: "En curso",
+        nombreEnCurso: "Proyecto en curso",
+        descripcionEnCurso: "Estoy trabajando en él ahora mismo. Muy pronto estará aquí.",
+        etiquetaSiguiente: "Siguiente",
+        nombreSiguiente: "Próximo proyecto",
+        descripcionSiguiente: "Ya está pensado. Llegará después del que tengo en curso.",
+
+        // Experiencia y estudios
+        experiencia: "Experiencia",
+        trabajoTitulo: "Frontend Developer",
+        trabajoFecha: "actualidad",
+        trabajoTexto1: "Desarrollando proyectos personales centrados en la calidad del frontend, el diseño de interacción y el responsive.",
+        trabajoTexto2: "Mejorando constantemente a través de la práctica, la experimentación y el aprendizaje continuo.",
+        estudios: "Estudios",
+        estudio1Titulo: "Desarrollo de Aplicaciones Web",
+        estudio1Centro: "Linkia FP",
+        estudio1Fecha: "2024 — actualidad",
+        estudio1Texto1: "Formación centrada en desarrollo web moderno y arquitectura de aplicaciones.",
+        estudio1Texto2: "Aprendizaje de frontend, backend y bases de datos mediante proyectos prácticos.",
+        estudio2Titulo: "Animación 3D, Juegos y Entornos Interactivos",
+        estudio2Centro: "CIFOG",
+        estudio2Fecha: "2017 — 2020",
+        estudio2Texto1: "Formación creativa y técnica en producción digital y medios interactivos.",
+        estudio2Texto2: "Experiencia con diseño visual, herramientas multimedia y flujos de trabajo interactivos.",
+
+        // Contacto
+        contactoTitulo1: "Trabajemos",
+        contactoTitulo2: "juntos.",
+        campoNombre: "Nombre",
+        campoEmail: "Email",
+        campoMensaje: "Mensaje",
+        botonEnviar: "Enviar mensaje →",
+        enviando: "Enviando…",
+        mensajeEnviado: "Mensaje enviado",
+        mensajeEnviadoTexto: "Tu mensaje se ha enviado correctamente.",
+        mensajeError: "Algo ha fallado. Puedes escribirme directamente por email.",
+        copiado: "✓ Correo copiado",
+        copiarEmail: "Pulsa para copiar",
+        abrirContacto: "Abrir contacto",
+    },
+
+    // ---------- Catalán ----------
+    ca: {
+        // Barra de arriba y escritorio
+        menuInicio: "inici",
+        menuProyectos: "projectes",
+        menuSobreMi: "sobre mi",
+        menuExperiencia: "experiència",
+        menuContacto: "contacte",
+        secciones: "Seccions",
+        pista: "Obre les icones per explorar",
+        cerrar: "Tancar",
+        cambiarAClaro: "Canviar a mode clar",
+        cambiarAOscuro: "Canviar a mode fosc",
+        temaClaro: "clar",
+        temaOscuro: "fosc",
+        descargarCv: "Descarregar CV (PDF)",
+
+        // Inicio
+        saludoManana: "bon dia",
+        saludoTarde: "bona tarda",
+        saludoNoche: "bona nit",
+        titulo1: "Hola, sóc Laura.",
+        titulo2: "Desenvolupadora web.",
+        intro: "Creo webs netes, modernes i interactives, cuidant cada detall per oferir una bona experiència d'usuari. Ara mateix busco la meva primera oportunitat per créixer dins d'un equip.",
+
+        // Sobre mí
+        puesto: "Desenvolupadora web",
+        sobreMi1: "Sóc Laura Buscató, desenvolupadora web interessada en crear pàgines netes, modernes i interactives, cuidant cada detall per oferir una bona experiència a l'usuari.",
+        sobreMi2: "Gaudeixo aprenent noves tecnologies i aplicant-les als meus projectes, millorant amb cadascun d'ells.",
+        sobreMi3: "El meu objectiu és continuar formant-me i creixent com a desenvolupadora, avançant a poc a poc cada dia.",
+        habilidades: "Habilitats",
+
+        // Proyectos
+        numeroProyectos: "3 elements",
+        destacado: "Projecte destacat",
+        etiquetaVelaure: "Web d'hotel + reserves",
+        nombreVelaure: "Velaure",
+        descripcionVelaure: "Web d'un hotel de luxe fictici a la Costa Brava, només per a adults. La vaig fer pensant en el que veig cada dia a recepció: com es busca una habitació, com es calcula el preu d'una estada i quines dades es demanen per confirmar una reserva.",
+        queHace: "Què fa",
+        velaurePunto1: "Cercador per dates i adults; les habitacions ja reservades deixen de sortir.",
+        velaurePunto2: "Preu calculat nit a nit segons la temporada, amb règim i Pack Romàntic.",
+        velaurePunto3: "Reserva amb codi, que després es pot consultar o cancel·lar a “La meva reserva”.",
+        capturaPortada: "Portada",
+        capturaHabitaciones: "Cercador d'habitacions",
+        demo: "demo",
+        codigo: "codi",
+        proximos: "Propers projectes",
+        etiquetaEnCurso: "En curs",
+        nombreEnCurso: "Projecte en curs",
+        descripcionEnCurso: "Hi estic treballant ara mateix. Molt aviat serà aquí.",
+        etiquetaSiguiente: "Següent",
+        nombreSiguiente: "Proper projecte",
+        descripcionSiguiente: "Ja està pensat. Arribarà després del que tinc en curs.",
+
+        // Experiencia y estudios
+        experiencia: "Experiència",
+        trabajoTitulo: "Frontend Developer",
+        trabajoFecha: "actualitat",
+        trabajoTexto1: "Desenvolupant projectes personals centrats en la qualitat del frontend, el disseny d'interacció i el responsive.",
+        trabajoTexto2: "Millorant constantment a través de la pràctica, l'experimentació i l'aprenentatge continu.",
+        estudios: "Estudis",
+        estudio1Titulo: "Desenvolupament d'Aplicacions Web",
+        estudio1Centro: "Linkia FP",
+        estudio1Fecha: "2024 — actualitat",
+        estudio1Texto1: "Formació centrada en desenvolupament web modern i arquitectura d'aplicacions.",
+        estudio1Texto2: "Aprenentatge de frontend, backend i bases de dades mitjançant projectes pràctics.",
+        estudio2Titulo: "Animació 3D, Jocs i Entorns Interactius",
+        estudio2Centro: "CIFOG",
+        estudio2Fecha: "2017 — 2020",
+        estudio2Texto1: "Formació creativa i tècnica en producció digital i mitjans interactius.",
+        estudio2Texto2: "Experiència amb disseny visual, eines multimèdia i fluxos de treball interactius.",
+
+        // Contacto
+        contactoTitulo1: "Treballem",
+        contactoTitulo2: "junts.",
+        campoNombre: "Nom",
+        campoEmail: "Email",
+        campoMensaje: "Missatge",
+        botonEnviar: "Enviar missatge →",
+        enviando: "Enviant…",
+        mensajeEnviado: "Missatge enviat",
+        mensajeEnviadoTexto: "El teu missatge s'ha enviat correctament.",
+        mensajeError: "Alguna cosa ha fallat. Pots escriure'm directament per email.",
+        copiado: "✓ Correu copiat",
+        copiarEmail: "Prem per copiar",
+        abrirContacto: "Obrir contacte",
+    },
+
+    // ---------- Inglés ----------
+    en: {
+        // Barra de arriba y escritorio
+        menuInicio: "home",
+        menuProyectos: "projects",
+        menuSobreMi: "about",
+        menuExperiencia: "experience",
+        menuContacto: "contact",
+        secciones: "Sections",
+        pista: "Open the icons to explore",
+        cerrar: "Close",
+        cambiarAClaro: "Switch to light mode",
+        cambiarAOscuro: "Switch to dark mode",
+        temaClaro: "light",
+        temaOscuro: "dark",
+        descargarCv: "Download CV (PDF)",
+
+        // Inicio
+        saludoManana: "good morning",
+        saludoTarde: "good afternoon",
+        saludoNoche: "good evening",
+        titulo1: "Hello, I'm Laura.",
+        titulo2: "Web developer.",
+        intro: "I create clean, modern and interactive websites, paying attention to every detail to deliver a good user experience. Right now I'm looking for my first opportunity to grow within a team.",
+
+        // Sobre mí
+        puesto: "Web developer",
+        sobreMi1: "I'm Laura Buscató, a web developer interested in creating clean, modern, and interactive websites, paying attention to every detail to deliver a good user experience.",
+        sobreMi2: "I enjoy learning new technologies and applying them in my projects, improving with each one.",
+        sobreMi3: "My goal is to keep learning and growing as a developer, progressing little by little every day.",
+        habilidades: "Skills",
+
+        // Proyectos
+        numeroProyectos: "3 items",
+        destacado: "Featured project",
+        etiquetaVelaure: "Hotel website + booking",
+        nombreVelaure: "Velaure",
+        descripcionVelaure: "Website for a fictional adults-only luxury hotel on the Costa Brava. I built it around what I see every day at reception: how guests look for a room, how the price of a stay is worked out and what's needed to confirm a booking.",
+        queHace: "What it does",
+        velaurePunto1: "Search by dates and guests; rooms already booked disappear from the results.",
+        velaurePunto2: "Price calculated night by night by season, with board type and an optional Romantic Pack.",
+        velaurePunto3: "Booking with a code, which can be checked or cancelled later on “My booking”.",
+        capturaPortada: "Home page",
+        capturaHabitaciones: "Room search",
+        demo: "demo",
+        codigo: "code",
+        proximos: "Coming next",
+        etiquetaEnCurso: "In progress",
+        nombreEnCurso: "Project in progress",
+        descripcionEnCurso: "I'm building it right now. It'll be here very soon.",
+        etiquetaSiguiente: "Next",
+        nombreSiguiente: "Next project",
+        descripcionSiguiente: "Already planned. Coming after the current one.",
+
+        // Experiencia y estudios
+        experiencia: "Experience",
+        trabajoTitulo: "Frontend Developer",
+        trabajoFecha: "present",
+        trabajoTexto1: "Building personal projects focused on frontend quality, interaction design and responsive development.",
+        trabajoTexto2: "Continuously improving through experimentation, self-learning and hands-on implementation.",
+        estudios: "Studies",
+        estudio1Titulo: "Web Application Development",
+        estudio1Centro: "Linkia FP",
+        estudio1Fecha: "2024 — present",
+        estudio1Texto1: "Training focused on modern web development and application architecture.",
+        estudio1Texto2: "Learning frontend, backend and database fundamentals through practical projects.",
+        estudio2Titulo: "3D Animation, Games and Interactive Environments",
+        estudio2Centro: "CIFOG",
+        estudio2Fecha: "2017 — 2020",
+        estudio2Texto1: "Creative and technical training in digital production and interactive media.",
+        estudio2Texto2: "Experience with visual design, multimedia tools and interactive workflows.",
+
+        // Contacto
+        contactoTitulo1: "Let's work",
+        contactoTitulo2: "together.",
+        campoNombre: "Name",
+        campoEmail: "Email",
+        campoMensaje: "Message",
+        botonEnviar: "Send message →",
+        enviando: "Sending…",
+        mensajeEnviado: "Message sent",
+        mensajeEnviadoTexto: "Your message has been sent successfully.",
+        mensajeError: "Something went wrong. You can write to me directly by email.",
+        copiado: "✓ Email copied",
+        copiarEmail: "Click to copy",
+        abrirContacto: "Open contact",
+    },
+};
+
+// Días de la semana para el reloj
+const diasSemana = {
+    es: ["dom",  "lun",  "mar",  "mié",  "jue",  "vie",  "sáb"],
+    ca: ["dg",  "dl",  "dt",  "dc",  "dj",  "dv",  "ds"],
+    en: ["sun",  "mon",  "tue",  "wed",  "thu",  "fri",  "sat"],
+};
+
+// Frases de la ventana "sobre mí"
+const curiosidades = {
+    es: [
+        "500+ Tazas de café",
+        "30.000+ Líneas de código",
+        "3 Proyectos activos",
+        "4 Certificaciones",
+    ],
+    ca: [
+        "500+ Tasses de cafè",
+        "30.000+ Línies de codi",
+        "3 Projectes actius",
+        "4 Certificacions",
+    ],
+    en: [
+        "500+ Cups of coffee",
+        "30.000+ Lines of code",
+        "3 Active projects",
+        "4 Certifications",
+    ],
+};

@@ -1,0 +1,51 @@
+/* Colores y letras de la web. Por defecto modo oscuro; con la clase "claro" en el body, modo claro */
+
+/* ---------- Modo oscuro ---------- */
+
+:root {
+    --fondo: #1C181F;
+    --cuadricula: rgba(255, 255, 255, 0.05);
+    --texto-fondo: #B3A9AE;
+    --ventana: #26212A;
+    --barra: #2F2933;
+    --suave: #2F2933;
+    --campo: #1E1A21;
+    --tinta: #F4ECE6;
+    --texto-suave: #BDB1B0;
+    --linea: rgba(244, 236, 230, 0.18);
+    --terracota: #F0936E;
+    --terracota-claro: #4A2C24;
+    --mostaza: #EDBB5F;
+    --mostaza-claro: #453820;
+    --mostaza-medio: #66532B;
+    --melocoton-claro: #4A3129;
+    --lavanda-claro: #3A2F42;
+    --foco: rgba(240, 147, 110, 0.3);
+    --letra-titulos: "Instrument Serif", Georgia, serif;
+    --letra: "Geist", system-ui, sans-serif;
+    --letra-codigo: "Geist Mono", ui-monospace, monospace;
+    --sombra: 5px 5px 0 var(--tinta);
+}
+
+/* ---------- Modo claro ---------- */
+
+body.claro {
+    --fondo: #F1E8DC;
+    --cuadricula: rgba(58, 36, 28, 0.07);
+    --texto-fondo: #6A5446;
+    --ventana: #FFFCF8;
+    --barra: #F6EDE3;
+    --suave: #FAF3EC;
+    --campo: #FFFFFF;
+    --tinta: #2E211C;
+    --texto-suave: #6B5A50;
+    --linea: rgba(46, 33, 28, 0.2);
+    --terracota: #A9482A;
+    --terracota-claro: #F6DDD2;
+    --mostaza: #D99A2B;
+    --mostaza-claro: #F7E5BF;
+    --mostaza-medio: #EDCB85;
+    --melocoton-claro: #FBDCCB;
+    --lavanda-claro: #E9E0EE;
+    --foco: rgba(169, 72, 42, 0.2);
+}

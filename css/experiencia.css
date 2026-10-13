@@ -1,0 +1,52 @@
+/* Ventana de experiencia */
+
+/* ---------- Contenido ---------- */
+
+.contenido-experiencia {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14.5px;
+}
+
+.contenido-experiencia .etiqueta + .entrada {
+    margin-top: -2px;
+}
+
+.contenido-experiencia .etiqueta:not(:first-child) {
+    margin-top: 8px;
+}
+
+/* ---------- Cada experiencia o estudio ---------- */
+
+.entrada {
+    padding: 14px 16px;
+    border: 1.5px solid var(--tinta);
+    border-radius: 8px;
+}
+
+.entrada-actual {
+    background: var(--suave);
+}
+
+.entrada-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.entrada h3 {
+    font-size: 23px;
+    line-height: 1.15;
+}
+
+.entrada-cabecera .pequeno {
+    flex-shrink: 0;
+}
+
+.entrada-centro {
+    margin-bottom: 6px;
+}
