@@ -61,8 +61,8 @@
     width: 58px;
     height: 44px;
     border-radius: 6px;
-    background: var(--mostaza-claro);
-    box-shadow: inset 0 8px 0 var(--mostaza-medio);
+    background: var(--mostaza-medio);
+    box-shadow: inset 0 9px 0 var(--mostaza);
 }
 
 .dibujo-redondo {
@@ -81,7 +81,7 @@
     width: 44px;
     height: 54px;
     border-radius: 5px;
-    background: var(--mostaza-claro);
+    background: var(--ventana);
     flex-direction: column;
     align-items: stretch;
     justify-content: flex-start;
@@ -102,13 +102,13 @@
     width: 44px;
     height: 54px;
     border-radius: 5px;
-    background: var(--terracota-claro);
+    background: var(--terracota);
     align-items: flex-end;
     padding-bottom: 6px;
     font-family: var(--letra-codigo);
     font-size: 10px;
-    font-weight: 500;
-    color: var(--terracota);
+    font-weight: 600;
+    color: var(--ventana);
 }
 
 /* ---------- Texto de abajo ---------- */

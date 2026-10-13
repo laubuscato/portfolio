@@ -120,7 +120,7 @@
                 </button>
 
                 <button type="button" class="icono" data-abrir="sobre-mi">
-                    <span class="dibujo dibujo-redondo color-terracota" aria-hidden="true">
+                    <span class="dibujo dibujo-redondo color-lavanda" aria-hidden="true">
                         <svg
                             width="22"
                             height="22"
@@ -266,7 +266,11 @@
                                         >velaure · <span id="captura-nombre" data-i18n="capturaPortada">Portada</span></span
                                     >
                                 </div>
-                                <img src="img/velaure.webp" alt="Velaure" class="navegador-captura" id="captura-grande" />
+                                <!-- Al pulsar la captura se abre ampliada en el visor -->
+                                <button type="button" class="captura-ampliar" id="boton-ampliar" data-i18n-aria="ampliarCaptura" aria-label="Ampliar imagen">
+                                    <img src="img/velaure.webp" alt="Velaure" class="navegador-captura" id="captura-grande" />
+                                    <span class="ampliar-pista mono" aria-hidden="true">⤢ <span data-i18n="ampliar">ampliar</span></span>
+                                </button>
                             </div>
                             <div class="miniaturas">
                                 <button
@@ -288,6 +292,26 @@
                                 >
                                     <img src="img/velaure-habitaciones.webp" alt="" loading="lazy" />
                                     <span class="mono" data-i18n="capturaHabitaciones">Buscador de habitaciones</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="miniatura"
+                                    aria-pressed="false"
+                                    data-captura="img/velaure-reserva.webp"
+                                    data-nombre="capturaReserva"
+                                >
+                                    <img src="img/velaure-reserva.webp" alt="" loading="lazy" />
+                                    <span class="mono" data-i18n="capturaReserva">Página de reserva</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="miniatura"
+                                    aria-pressed="false"
+                                    data-captura="img/velaure-confirmacion.webp"
+                                    data-nombre="capturaConfirmacion"
+                                >
+                                    <img src="img/velaure-confirmacion.webp" alt="" loading="lazy" />
+                                    <span class="mono" data-i18n="capturaConfirmacion">Confirmación</span>
                                 </button>
                             </div>
                         </div>
@@ -478,6 +502,14 @@
         </div>
 
         <!-- JavaScript (el orden importa: main.js siempre el último) -->
+        <!-- Visor para ver las capturas de Velaure en grande -->
+        <dialog class="visor" id="visor">
+            <img id="visor-imagen" src="" alt="" />
+            <button type="button" class="visor-boton visor-cerrar" id="visor-cerrar" data-i18n-aria="cerrar" aria-label="Cerrar">✕</button>
+            <button type="button" class="visor-boton visor-anterior" id="visor-anterior" data-i18n-aria="anterior" aria-label="Anterior">←</button>
+            <button type="button" class="visor-boton visor-siguiente" id="visor-siguiente" data-i18n-aria="siguiente" aria-label="Siguiente">→</button>
+        </dialog>
+
         <script src="js/traducciones.js"></script>
         <script src="js/idioma.js"></script>
         <script src="js/tema.js"></script>

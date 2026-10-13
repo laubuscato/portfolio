@@ -77,6 +77,140 @@
     object-position: top;
 }
 
+/* ---------- Botón para ampliar la captura ---------- */
+
+.captura-ampliar {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.captura-ampliar img {
+    display: block;
+}
+
+/* Etiqueta "ampliar" que aparece al pasar el ratón */
+.ampliar-pista {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 4px 10px;
+    background: var(--ventana);
+    border: 1.5px solid var(--tinta);
+    border-radius: 6px;
+    font-size: 11px;
+    color: var(--tinta);
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.captura-ampliar:hover .ampliar-pista,
+.captura-ampliar:focus-visible .ampliar-pista {
+    opacity: 1;
+}
+
+/* En móviles y tablets no hay ratón, así que la etiqueta se ve siempre */
+@media (hover: none) {
+    .ampliar-pista {
+        opacity: 1;
+    }
+}
+
+/* ---------- Visor de capturas en grande ---------- */
+
+.visor {
+    /* Quito los límites de tamaño que el navegador pone por defecto */
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    overflow: visible;
+    color: var(--tinta);
+    border: 2px solid var(--tinta);
+    border-radius: 10px;
+    background: var(--ventana);
+    box-shadow: 6px 6px 0 var(--tinta);
+}
+
+.visor::backdrop {
+    background: rgba(20, 14, 12, 0.7);
+}
+
+.visor img {
+    display: block;
+    max-width: calc(100vw - 140px);
+    max-height: calc(100vh - 80px);
+    border-radius: 8px;
+}
+
+.visor-boton {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ventana);
+    border: 2px solid var(--tinta);
+    border-radius: 50%;
+    color: var(--tinta);
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.12s;
+}
+
+.visor-boton:hover {
+    transform: scale(1.08);
+}
+
+.visor-cerrar {
+    top: -18px;
+    right: -18px;
+}
+
+.visor-anterior {
+    top: 50%;
+    left: -56px;
+    margin-top: -20px;
+}
+
+.visor-siguiente {
+    top: 50%;
+    right: -56px;
+    margin-top: -20px;
+}
+
+/* En el móvil las flechas van debajo de la imagen */
+@media (max-width: 900px) {
+    .visor img {
+        max-width: calc(100vw - 24px);
+        max-height: calc(100vh - 140px);
+    }
+
+    .visor-anterior,
+    .visor-siguiente {
+        top: auto;
+        bottom: -56px;
+        margin-top: 0;
+    }
+
+    .visor-anterior {
+        left: calc(50% - 50px);
+    }
+
+    .visor-siguiente {
+        right: calc(50% - 50px);
+    }
+
+    .visor-cerrar {
+        top: -50px;
+        right: 0;
+    }
+}
+
 /* ---------- Miniaturas para cambiar de captura ---------- */
 
 .miniaturas {

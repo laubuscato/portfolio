@@ -30,22 +30,22 @@
 /* ---------- Modo claro ---------- */
 
 body.claro {
-    --fondo: #F1E8DC;
-    --cuadricula: rgba(58, 36, 28, 0.07);
-    --texto-fondo: #6A5446;
-    --ventana: #FFFCF8;
-    --barra: #F6EDE3;
-    --suave: #FAF3EC;
+    --fondo: #F0DFCD;
+    --cuadricula: rgba(150, 80, 50, 0.08);
+    --texto-fondo: #5F4A3E;
+    --ventana: #FFFDF9;
+    --barra: #FCE6D8;
+    --suave: #FCF5EE;
     --campo: #FFFFFF;
-    --tinta: #2E211C;
-    --texto-suave: #6B5A50;
-    --linea: rgba(46, 33, 28, 0.2);
-    --terracota: #A9482A;
-    --terracota-claro: #F6DDD2;
-    --mostaza: #D99A2B;
-    --mostaza-claro: #F7E5BF;
-    --mostaza-medio: #EDCB85;
-    --melocoton-claro: #FBDCCB;
-    --lavanda-claro: #E9E0EE;
-    --foco: rgba(169, 72, 42, 0.2);
+    --tinta: #261B17;
+    --texto-suave: #655449;
+    --linea: rgba(38, 27, 23, 0.16);
+    --terracota: #AD4527;
+    --terracota-claro: #F8DACD;
+    --mostaza: #DE9B22;
+    --mostaza-claro: #FAE4B8;
+    --mostaza-medio: #F0C977;
+    --melocoton-claro: #FFCFB8;
+    --lavanda-claro: #E4D9F2;
+    --foco: rgba(173, 69, 39, 0.22);
 }
