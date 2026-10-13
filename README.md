@@ -2,7 +2,7 @@
 
 Mi portfolio personal: [laurabuscato.com](https://laurabuscato.com)
 
-Es una web con forma de escritorio de ordenador ("Laura OS"): cada sección es una ventana que se abre desde los iconos del escritorio. En el móvil las ventanas se muestran una debajo de otra.
+Es una web con forma de escritorio de ordenador: cada sección es una ventana que se abre desde los iconos del escritorio. En el móvil las ventanas se muestran una debajo de otra.
 
 ## Tecnologías
 

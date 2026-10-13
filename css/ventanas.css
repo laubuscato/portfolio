@@ -34,9 +34,10 @@
     animation-fill-mode: both;
 }
 
+/* Lo más grande posible sin tapar los iconos ni salirse por abajo */
 .ventana-proyectos {
-    width: min(1200px, 84vw);
-    max-height: calc(97% - 50px);
+    width: min(1400px, 100vw - 280px, (100dvh - 390px) * 2.9);
+    max-height: calc(100% - 32px);
 }
 
 .ventana-experiencia {
