@@ -18,7 +18,7 @@ const traducciones = {
         cambiarAOscuro: "Cambiar a modo oscuro",
         temaClaro: "claro",
         temaOscuro: "oscuro",
-        descargarCv: "Descargar CV (PDF)",
+        verCv: "Ver CV (PDF)",
 
         // Inicio
         saludoManana: "buenos días",
@@ -112,7 +112,7 @@ const traducciones = {
         cambiarAOscuro: "Canviar a mode fosc",
         temaClaro: "clar",
         temaOscuro: "fosc",
-        descargarCv: "Descarregar CV (PDF)",
+        verCv: "Veure CV (PDF)",
 
         // Inicio
         saludoManana: "bon dia",
@@ -206,7 +206,7 @@ const traducciones = {
         cambiarAOscuro: "Switch to dark mode",
         temaClaro: "light",
         temaOscuro: "dark",
-        descargarCv: "Download CV (PDF)",
+        verCv: "View CV (PDF)",
 
         // Inicio
         saludoManana: "good morning",
