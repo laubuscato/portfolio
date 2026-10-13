@@ -119,4 +119,10 @@
     bottom: 34px;
     font-size: 11.5px;
     color: var(--texto-fondo);
+    transition: opacity 0.2s;
+}
+
+/* Con proyectos abierta se esconde, porque la ventana la taparía a medias */
+.escritorio:has(#proyectos:not([hidden])) .pista {
+    opacity: 0;
 }

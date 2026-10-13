@@ -262,9 +262,11 @@
 
     /* ---------- Texto de abajo y píldora del email ---------- */
 
-    .pista {
+    .pista,
+    .escritorio:has(#proyectos:not([hidden])) .pista {
         position: static;
         text-align: center;
+        opacity: 1;
     }
 
     .pildora {
