@@ -14,6 +14,14 @@ const traducciones = {
         secciones: "Secciones",
         pista: "Abre los iconos para explorar",
         cerrar: "Cerrar",
+
+        // Títulos de las ventanas
+        tituloInicio: "inicio.txt",
+        tituloSobreMi: "sobre-mi",
+        tituloProyectos: "~/proyectos",
+        tituloExperiencia: "experiencia.log",
+        tituloContacto: "contacto.app",
+
         cambiarAClaro: "Cambiar a modo claro",
         cambiarAOscuro: "Cambiar a modo oscuro",
         temaClaro: "claro",
@@ -108,6 +116,14 @@ const traducciones = {
         secciones: "Seccions",
         pista: "Obre les icones per explorar",
         cerrar: "Tancar",
+
+        // Títulos de las ventanas
+        tituloInicio: "inici.txt",
+        tituloSobreMi: "sobre-mi",
+        tituloProyectos: "~/projectes",
+        tituloExperiencia: "experiencia.log",
+        tituloContacto: "contacte.app",
+
         cambiarAClaro: "Canviar a mode clar",
         cambiarAOscuro: "Canviar a mode fosc",
         temaClaro: "clar",
@@ -202,6 +218,14 @@ const traducciones = {
         secciones: "Sections",
         pista: "Open the icons to explore",
         cerrar: "Close",
+
+        // Títulos de las ventanas
+        tituloInicio: "home.txt",
+        tituloSobreMi: "about-me",
+        tituloProyectos: "~/projects",
+        tituloExperiencia: "experience.log",
+        tituloContacto: "contact.app",
+
         cambiarAClaro: "Switch to light mode",
         cambiarAOscuro: "Switch to dark mode",
         temaClaro: "light",
