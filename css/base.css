@@ -160,6 +160,11 @@ img {
     color: var(--texto-suave);
 }
 
+/* En ordenador ya sale en la franja izquierda */
+.pie-copyright {
+    display: none;
+}
+
 /* Pantallas bajitas */
 @media (max-height: 800px) {
     .seccion {
