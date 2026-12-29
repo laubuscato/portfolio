@@ -1,83 +1,65 @@
-/* Ventana de inicio */
+/* Inicio */
 
-/* ---------- Contenido ---------- */
-
-.contenido-inicio {
-    padding: 56px 60px 60px;
+.inicio {
+    min-height: 100vh;
+    padding: 110px 0 60px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
 }
 
-.contenido-inicio > .pequeno {
-    margin-bottom: 16px;
-}
-
-/* ---------- Título que se escribe solo ---------- */
-
-.titulo {
+.inicio-texto {
+    padding-right: 60px;
     display: flex;
     flex-direction: column;
-    letter-spacing: -0.02em;
-    line-height: 0.98;
-    font-weight: 400;
+    justify-content: center;
+    gap: 24px;
 }
 
-.titulo-linea {
-    min-height: 1em;
+.titulo {
+    min-height: 1.88em;
+    font-size: min(150px, 10vw);
+    line-height: 0.94;
+    white-space: pre-line;
 }
 
-.titulo-linea-1 {
-    font-size: clamp(56px, 6.4vw, 104px);
+.subtitulo {
+    min-height: 1.2em;
+    font-family: var(--letra-titulo);
+    font-size: 36px;
+    line-height: 1.2;
 }
 
-.titulo-linea-2 {
-    font-size: clamp(38px, 4.3vw, 68px);
+/* Cursor */
+.cursor {
+    display: inline-block;
+    width: 3px;
+    height: 0.95em;
+    margin-left: 8px;
+    vertical-align: -0.1em;
+    background: var(--acento);
+    animation: parpadeo 1s steps(1) infinite;
 }
 
-.resaltado {
-    color: var(--terracota);
+.titulo .cursor {
+    margin-right: -11px;
+}
+
+@keyframes parpadeo {
+    50% {
+        opacity: 0;
+    }
 }
 
 .intro {
-    margin-top: 26px;
-    max-width: 620px;
-    color: var(--texto-suave);
-    font-size: 19px;
+    max-width: 540px;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    line-height: 1.8;
 }
 
-/* ---------- Botones de GitHub y LinkedIn ---------- */
-
-.redes {
-    margin-top: 28px;
+.inicio-botones {
     display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.boton-red {
-    min-height: 46px;
-    padding: 0 18px;
-    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    background: var(--ventana);
-    border: 2px solid var(--tinta);
-    border-radius: 8px;
-    box-shadow: 3px 3px 0 var(--tinta);
-    font-size: 14px;
-    font-weight: 500;
-    text-decoration: none;
-    transition: transform 0.12s, box-shadow 0.12s, background 0.12s;
-}
-
-.boton-red svg {
-    width: 18px;
-    height: 18px;
-}
-
-.boton-red span {
-    color: var(--terracota);
-}
-
-.boton-red:hover {
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0 var(--terracota);
+    gap: 28px;
+    padding-top: 6px;
 }

@@ -1,0 +1,55 @@
+/* Menú y franja izquierda */
+
+/* ---------- Menú ---------- */
+
+.menu {
+    display: flex;
+    gap: 26px;
+}
+
+.menu-enlace {
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--texto-suave);
+}
+
+.menu-enlace:hover {
+    color: var(--texto);
+}
+
+/* Sección activa */
+.menu-enlace.activo {
+    color: var(--texto);
+    border-bottom-color: var(--acento);
+}
+
+/* ---------- Franja izquierda ---------- */
+
+.franja-lateral {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--ancho-franja);
+    padding-bottom: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-right: 1px solid var(--linea);
+    background: var(--fondo);
+    z-index: 100;
+}
+
+/* Texto girado */
+.franja-copyright {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: var(--texto-suave);
+}

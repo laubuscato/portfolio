@@ -1,6 +1,6 @@
-// Formulario de contacto y copiar el email
+// Contacto
 
-// ---------- Formulario (se envía con Formspree) ----------
+// ---------- Formulario (Formspree) ----------
 
 const formulario = document.getElementById("formulario");
 const botonEnviar = document.getElementById("boton-enviar");
@@ -41,20 +41,19 @@ document.getElementById("boton-ok").addEventListener("click", function () {
     formulario.hidden = false;
 });
 
-// ---------- Copiar el email (píldora de abajo a la derecha) ----------
+// ---------- Copiar email ----------
 
 const avisoCopiado = document.getElementById("aviso-copiado");
 let temporizadorAviso;
 
-// En el móvil (o sin https) navigator.clipboard puede no existir,
-// así que si falla se copia con un textarea escondido
-function copiarTexto(texto) {
+// Si no hay https, se copia con un textarea
+function copiarTexto(contenido) {
     if (navigator.clipboard && window.isSecureContext) {
-        return navigator.clipboard.writeText(texto);
+        return navigator.clipboard.writeText(contenido);
     }
 
     const campo = document.createElement("textarea");
-    campo.value = texto;
+    campo.value = contenido;
     campo.setAttribute("readonly", "");
     campo.style.position = "fixed";
     campo.style.opacity = "0";

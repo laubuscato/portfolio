@@ -2,7 +2,7 @@
 
 const botonTema = document.getElementById("boton-tema");
 
-// Si no hay nada guardado, uso el modo del sistema
+// Tema guardado o el del sistema
 let modoClaro;
 const temaGuardado = localStorage.getItem("tema");
 
@@ -16,12 +16,8 @@ function actualizarBotonTema() {
     document.body.classList.toggle("claro", modoClaro);
 
     if (modoClaro) {
-        document.getElementById("tema-icono").textContent = "☾";
-        document.getElementById("tema-texto").textContent = texto("temaOscuro");
         botonTema.setAttribute("aria-label", texto("cambiarAOscuro"));
     } else {
-        document.getElementById("tema-icono").textContent = "☀";
-        document.getElementById("tema-texto").textContent = texto("temaClaro");
         botonTema.setAttribute("aria-label", texto("cambiarAClaro"));
     }
 }

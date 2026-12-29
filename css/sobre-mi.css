@@ -1,90 +1,30 @@
-/* Ventana sobre mí */
+/* Sobre mí */
 
-/* ---------- Perfil ---------- */
+.sobre-mi {
+    padding-left: 40px;
+    border-left: 1px solid var(--linea);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    line-height: 1.75;
+}
 
 .perfil {
-    padding: 24px 26px;
     display: flex;
-    align-items: center;
-    gap: 20px;
-    border-bottom: 1.5px dashed var(--linea);
+    align-items: flex-end;
+    gap: 18px;
 }
 
 .perfil-foto {
-    width: 120px;
-    height: 120px;
-    flex-shrink: 0;
+    width: 104px;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
-    border: 2px solid var(--tinta);
-    border-radius: 50%;
-    background: var(--suave);
+    border-radius: 14px;
 }
 
 .perfil-nombre {
-    font-size: 38px;
-    line-height: 1;
-    margin-bottom: 6px;
-}
-
-/* ---------- Texto ---------- */
-
-.sobre-mi-texto {
-    padding: 20px 26px 4px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 16px;
-}
-
-.curiosidad {
-    margin: 14px 26px 0;
-    min-height: 1.6em;
-    font-size: 14px;
-    color: var(--terracota);
-}
-
-/* ---------- Habilidades ---------- */
-
-.habilidades {
-    padding: 16px 26px 24px;
-}
-
-.habilidades .etiqueta {
-    margin-bottom: 10px;
-}
-
-.habilidades-lista {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-    font-size: 13px;
-}
-
-.habilidad {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-    padding: 12px 4px 10px;
-    border: 2px solid var(--tinta);
-    border-radius: 7px;
-    box-shadow: 3px 3px 0 var(--tinta);
-    transition: transform 0.15s, box-shadow 0.15s;
-}
-
-.habilidad img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
-    transition: transform 0.15s;
-}
-
-/* Al pasar el ratón se levanta y el logo se inclina */
-.habilidad:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 0 var(--tinta);
-}
-
-.habilidad:hover img {
-    transform: rotate(-6deg) scale(1.08);
+    font-family: var(--letra-titulo);
+    font-size: 30px;
+    line-height: 1.1;
 }

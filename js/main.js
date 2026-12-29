@@ -1,7 +1,4 @@
-// Pone en marcha la web al cargar la página
-
-colocarVentanas();
-actualizarCapas();
-
-// También pone el tema, el reloj y las animaciones de texto
+// Inicio de la web
 cambiarIdioma(idioma);
+
+marcarEnlace("inicio");

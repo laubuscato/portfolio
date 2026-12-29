@@ -1,6 +1,6 @@
-// Idioma de la web (español, catalán o inglés)
+// Idioma
 
-// El idioma guardado, el del navegador o, si no lo tengo, inglés
+// Idioma guardado, el del navegador o inglés
 let idioma = localStorage.getItem("idioma");
 
 if (!traducciones[idioma]) {
@@ -13,7 +13,7 @@ if (!traducciones[idioma]) {
     }
 }
 
-// ---------- Cambiar de idioma ----------
+// ---------- Cambiar idioma ----------
 
 function texto(nombre) {
     return traducciones[idioma][nombre];
@@ -24,7 +24,7 @@ function cambiarIdioma(nuevoIdioma) {
     localStorage.setItem("idioma", idioma);
     document.documentElement.lang = idioma;
 
-    // Pone el texto a todo lo que tenga data-i18n
+    // Textos con data-i18n
     document.querySelectorAll("[data-i18n]").forEach(function (elemento) {
         elemento.textContent = texto(elemento.dataset.i18n);
     });
@@ -43,11 +43,10 @@ function cambiarIdioma(nuevoIdioma) {
         boton.setAttribute("aria-pressed", elegido);
     });
 
-    // Textos que se ponen desde otros archivos
+    // Textos de otros archivos
     actualizarBotonTema();
-    actualizarReloj();
+    actualizarSaludo();
     escribirTitulo();
-    reiniciarCuriosidades();
 }
 
 document.querySelectorAll("[data-idioma]").forEach(function (boton) {

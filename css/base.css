@@ -1,56 +1,59 @@
 /* Estilos generales */
 
-/* ---------- Generales ---------- */
+* {
+    box-sizing: border-box;
+}
 
 [hidden] {
     display: none !important;
 }
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--alto-barra) - 40px);
 }
 
-html,
 body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--letra);
+    font-size: 14px;
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+h1,
+h2,
+h3,
+p {
     margin: 0;
 }
 
-body {
-    background-color: var(--fondo);
-    background-image:
-        linear-gradient(var(--cuadricula) 1px, transparent 1px),
-        linear-gradient(90deg, var(--cuadricula) 1px, transparent 1px);
-    background-size: 36px 36px;
-    color: var(--tinta);
-    font-family: var(--letra);
-    font-size: 16px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    transition: background-color 0.3s, color 0.3s;
+h1,
+h2,
+h3 {
+    font-family: var(--letra-titulo);
+    font-weight: 400;
+    line-height: 1.1;
 }
 
 a {
     color: inherit;
 }
 
-button,
-input,
-textarea {
-    font: inherit;
-    color: inherit;
+a:hover {
+    color: var(--acento);
 }
 
 button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
     cursor: pointer;
-}
-
-p,
-h1,
-h2,
-h3 {
-    margin: 0;
 }
 
 img {
@@ -59,70 +62,111 @@ img {
 }
 
 :focus-visible {
-    outline: 2px solid var(--terracota);
-    outline-offset: 2px;
+    outline: 2px solid var(--acento);
+    outline-offset: 3px;
 }
 
-/* ---------- Clases de ayuda ---------- */
+/* ---------- Clases comunes ---------- */
 
-.mono {
-    font-family: var(--letra-codigo);
-}
-
-.serif {
-    font-family: var(--letra-titulos);
-    font-weight: 400;
-}
-
-.suave {
+.texto-suave {
     color: var(--texto-suave);
 }
 
 .pequeno {
-    font-size: 12px;
+    font-size: 13px;
 }
 
+.acento {
+    color: var(--acento);
+}
+
+/* Etiqueta pequeña en mayúsculas */
 .etiqueta {
     font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
-    letter-spacing: 0.04em;
+    color: var(--texto-suave);
 }
 
-/* ---------- Fondos de color suave ---------- */
-
-.color-terracota {
-    background: var(--terracota-claro);
+/* HTML / CSS / JavaScript */
+.habilidades {
+    font-size: 13px;
 }
 
-.color-mostaza {
-    background: var(--mostaza-claro);
+.habilidades .barra {
+    color: var(--acento);
 }
 
-.color-melocoton {
-    background: var(--melocoton-claro);
+/* ---------- Secciones ---------- */
+
+.contenido {
+    margin-left: var(--ancho-franja);
+    padding: 0 60px;
 }
 
-.color-lavanda {
-    background: var(--lavanda-claro);
+/* Ancho máximo */
+.contenido > * {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.color-tinta {
-    background: var(--tinta);
-    color: var(--ventana);
+.seccion {
+    padding: 90px 0;
+    border-top: 1px solid var(--linea);
 }
 
-/* ---------- Cursor que parpadea ---------- */
+.seccion-titulo {
+    font-size: 88px;
+    line-height: 1;
+}
 
-.cursor {
+/* ---------- Botones ---------- */
+
+.boton-principal {
     display: inline-block;
-    width: 3px;
-    height: 0.8em;
-    margin-left: 6px;
-    vertical-align: -0.05em;
-    background: var(--mostaza);
-    animation: parpadear 1.1s steps(1) infinite;
+    padding: 14px 24px;
+    background: var(--texto);
+    color: var(--fondo);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
 }
 
-@keyframes parpadear {
-    50% { opacity: 0; }
+.boton-principal:hover {
+    background: var(--acento);
+    color: var(--fondo);
+}
+
+.enlace-subrayado {
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--acento);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+/* ---------- Pie de página ---------- */
+
+.pie {
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 0 34px;
+    border-top: 1px solid var(--linea);
+    font-size: 12.5px;
+    color: var(--texto-suave);
+}
+
+/* Pantallas bajitas */
+@media (max-height: 800px) {
+    .seccion {
+        padding: 70px 0;
+    }
+
+    .seccion-titulo {
+        font-size: 64px;
+    }
 }

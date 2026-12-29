@@ -1,52 +1,40 @@
-/* Ventana de experiencia */
+/* Experiencia */
 
-/* ---------- Contenido ---------- */
-
-.contenido-experiencia {
-    padding: 18px 20px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    font-size: 14.5px;
+.experiencia-lista {
+    max-width: 960px;
+    margin-top: 44px;
 }
 
-.contenido-experiencia .etiqueta + .entrada {
-    margin-top: -2px;
+.seccion-experiencia .etiqueta {
+    margin-bottom: 10px;
 }
 
-.contenido-experiencia .etiqueta:not(:first-child) {
-    margin-top: 8px;
+.entrada + .etiqueta {
+    margin-top: 26px;
 }
-
-/* ---------- Cada experiencia o estudio ---------- */
 
 .entrada {
-    padding: 14px 16px;
-    border: 1.5px solid var(--tinta);
-    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+    padding: 26px 0;
+    border-top: 1px solid var(--linea);
+    font-size: 14px;
+    line-height: 1.75;
 }
 
-.entrada-actual {
-    background: var(--suave);
-}
-
-.entrada-cabecera {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    margin-bottom: 4px;
+.entrada-fecha {
+    padding-top: 8px;
+    font-size: 13px;
 }
 
 .entrada h3 {
-    font-size: 23px;
+    font-size: 32px;
     line-height: 1.15;
 }
 
-.entrada-cabecera .pequeno {
-    flex-shrink: 0;
-}
-
-.entrada-centro {
-    margin-bottom: 6px;
+.entrada-lugar {
+    margin: 6px 0;
+    font-size: 13px;
+    font-weight: 600;
 }
