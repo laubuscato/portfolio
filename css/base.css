@@ -165,6 +165,10 @@ img {
     display: none;
 }
 
+.pie-arriba {
+    text-decoration: none;
+}
+
 /* Pantallas bajitas */
 @media (max-height: 800px) {
     .seccion {

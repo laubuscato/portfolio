@@ -163,8 +163,6 @@
     }
 
     .pie {
-        flex-direction: column;
-        gap: 6px;
         padding-bottom: 100px;
     }
 

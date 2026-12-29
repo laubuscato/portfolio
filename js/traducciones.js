@@ -78,6 +78,7 @@ const traducciones = {
         copiado: "Correo copiado",
         copiar: "Copiar",
         copiarEmail: "Pulsa para copiar",
+        volverArriba: "Volver arriba ↑",
     },
 
     // ---------- Catalán ----------
@@ -157,6 +158,7 @@ const traducciones = {
         copiado: "Correu copiat",
         copiar: "Copiar",
         copiarEmail: "Prem per copiar",
+        volverArriba: "Tornar a dalt ↑",
     },
 
     // ---------- Inglés ----------
@@ -236,6 +238,7 @@ const traducciones = {
         copiado: "Email copied",
         copiar: "Copy",
         copiarEmail: "Click to copy",
+        volverArriba: "Back to top ↑",
     },
 };
 
